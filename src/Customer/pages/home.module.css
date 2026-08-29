@@ -1,0 +1,16 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-danger {
+  background-color: #e91e63;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c2185b;
+}
+
+h2 {
+  color: #e91e63;
+}
